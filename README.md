@@ -11,3 +11,5 @@ GitHub Pages public repository for the Runmates privacy policy.
 ## Publish
 
 Push this repository to a public GitHub repository, then enable GitHub Pages.
+
+Last update: 2026-03-25
